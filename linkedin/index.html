@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sh4rron · linkedin? nah</title>
+<meta name="description" content="no linkedin here. play a game instead.">
+<meta name="theme-color" content="#050d1a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=2">
+<link rel="stylesheet" href="page.css?v=1">
+</head>
+<body class="nope">
+
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div></div>
+<div class="bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="grain"></div>
+</div>
+
+<header class="nav nav--static scrolled">
+  <a href="../" class="logo" aria-label="sh4rron, back home">sh4rron<span class="blink">_</span></a>
+  <a href="../#contact" class="back mono"><span aria-hidden="true">←</span> back</a>
+</header>
+
+<main class="nope__main">
+  <section class="nope__hero">
+    <div class="idcard intro" style="--d:.05s" aria-hidden="true">
+      <div class="idcard__top">
+        <span class="idcard__avatar"><i></i></span>
+        <div class="idcard__lines">
+          <span class="redact" style="--w:72%;--rd:.5s"></span>
+          <span class="redact" style="--w:48%;--rd:.65s"></span>
+        </div>
+        <span class="idcard__stamp mono">classified</span>
+      </div>
+      <div class="idcard__rows mono">
+        <span>name</span><span class="redact" style="--w:90%;--rd:.8s"></span>
+        <span>face</span><span class="redact" style="--w:62%;--rd:.92s"></span>
+        <span>city</span><span class="redact" style="--w:76%;--rd:1.04s"></span>
+        <span>job</span><span class="nope__open mono">open to vibes</span>
+      </div>
+    </div>
+
+    <p class="eyebrow mono intro" style="--d:.2s">// linkedin.exe has stopped responding</p>
+    <h1 class="nope__title intro" style="--d:.3s" aria-label="i ain't tryna dox myself lmao, maybe in the future when i really need a job">
+      <span class="ln"><span>i ain't tryna</span></span>
+      <span class="ln"><span><em>dox</em> myself lmao</span></span>
+    </h1>
+    <p class="nope__sub intro" style="--d:.55s">maybe in the future when i <span class="squiggle">really</span> need a job <span class="wave" aria-hidden="true">🫠</span></p>
+
+    <button class="btn btn--solid magnetic play-btn intro" style="--d:.75s" type="button" aria-expanded="false" aria-controls="arcade">
+      <span>go play some game while ur here <b aria-hidden="true">▸</b></span>
+    </button>
+  </section>
+
+  <section class="arcade" id="arcade" aria-label="Minigame: stay anon" inert>
+    <div class="arcade__inner">
+      <div class="arcade__frame">
+        <div class="arcade__hud mono" aria-live="polite">
+          <span>score <b class="js-score">0</b></span>
+          <span class="arcade__name">stay<span class="accent">_</span>anon</span>
+          <span>best <b class="js-best">0</b></span>
+        </div>
+        <div class="arcade__stage">
+          <canvas class="arcade__canvas" aria-label="Game area. Move left and right to dodge falling info leaks and grab the sparkles."></canvas>
+          <div class="overlay is-on" data-state="start">
+            <p class="overlay__kicker mono">stay_anon</p>
+            <h2 class="overlay__title">don't let ur info leak</h2>
+            <p class="overlay__text">dodge the <span class="tag tag--bad">name</span> <span class="tag tag--bad">face</span> <span class="tag tag--bad">addr</span> drops. grab <span class="accent">✦</span> for bonus.</p>
+            <button class="btn btn--solid overlay__btn" type="button"><span>start</span></button>
+            <p class="overlay__keys mono"><span class="kbd">←</span><span class="kbd">→</span> / <span class="kbd">A</span><span class="kbd">D</span> or drag · <span class="kbd">P</span> pause</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© <span class="year">2026</span> sh4rron</span>
+  <span>no recruiters were harmed</span>
+  <a href="../">home ↑</a>
+</footer>
+
+<script src="game.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sh4rron</title>
+<meta name="description" content="sh4rron. Full-stack dev in the making who likes reverse engineering. On my way to becoming a Software Engineer or IT Project Manager.">
+<meta name="theme-color" content="#050d1a">
+<meta property="og:title" content="sh4rron">
+<meta property="og:description" content="Still learning, always building.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="is-loading">
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__name">
+    <span style="--i:0">s</span><span style="--i:1">h</span><span style="--i:2">4</span><span style="--i:3">r</span><span style="--i:4">r</span><span style="--i:5">o</span><span style="--i:6">n</span>
+  </div>
+  <div class="loader__bar"><i></i></div>
+  <div class="loader__count">0</div>
+</div>
+
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="grain"></div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="sh4rron, back to top">sh4rron<span class="blink">_</span></a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#about">about</a>
+    <a href="#work">work</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" inert>
+  <a href="#about"><span class="mono">01</span>About</a>
+  <a href="#work"><span class="mono">02</span>Work</a>
+  <a href="#contact"><span class="mono">03</span>Contact</a>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <canvas class="hero__canvas" aria-hidden="true"></canvas>
+    <div class="hero__inner">
+      <p class="mono hero__hi intro" style="--d:.05s">hi, i'm</p>
+      <h1 class="hero__name intro" style="--d:.15s" aria-label="sh4rron"><span class="scramble" aria-hidden="true">sh4rron</span></h1>
+      <p class="mono hero__role intro" style="--d:.35s"><span class="accent">&gt;</span> <span class="typed">still learning, always building</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="hero__lead intro" style="--d:.5s">I build software end to end and take it apart to see how it really works, mixing engineering, design and a project manager's mindset to ship things that are useful, simple and memorable.</p>
+      <div class="hero__cta intro" style="--d:.65s">
+        <a href="#work" class="btn btn--solid magnetic"><span>See my work</span></a>
+        <a href="#contact" class="btn magnetic"><span>Get in touch</span></a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint mono intro" style="--d:.9s" aria-label="Scroll to about"><span>scroll</span><i></i></a>
+  </section>
+
+  <section class="marquee" aria-label="Tools I work with">
+    <div class="marquee__row" data-tools="React,JavaScript,Tailwind CSS,PHP,Laravel,MySQL,REST APIs,Git"></div>
+    <div class="marquee__row reverse" data-tools="Reverse engineering,Rust,C#,Direct3D 12,Python,Luau,Roblox Studio,Unity"></div>
+  </section>
+
+  <section id="about" class="section about">
+    <p class="eyebrow mono reveal">// about</p>
+    <p class="statement">I'm sh4rron, an Information Systems student who wants to know how software works all the way down, from the interface to the API and the database, and sometimes past the binary itself. I'm also learning how great projects are planned and led, because one day I want to be the one who brings ideas, people and code together.</p>
+
+    <div class="cards">
+      <div class="reveal" style="--d:0s">
+        <article class="card">
+          <span class="card__num mono">01</span>
+          <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
+          <h3>Build</h3>
+          <p>Full-stack apps from front to back: React and Tailwind on top, PHP and Laravel APIs with SQL underneath.</p>
+        </article>
+      </div>
+      <div class="reveal" style="--d:.12s">
+        <article class="card">
+          <span class="card__num mono">02</span>
+          <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2"/><circle cx="15" cy="18" r="2"/></svg>
+          <h3>Plan</h3>
+          <p>A project manager's mindset: clear scope, honest priorities and good teamwork, so ideas actually ship.</p>
+        </article>
+      </div>
+      <div class="reveal" style="--d:.24s">
+        <article class="card">
+          <span class="card__num mono">03</span>
+          <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 6 6M8 10.5h5M10.5 8v5"/></svg>
+          <h3>Break</h3>
+          <p>Reverse engineering for fun: taking apart binaries, renderers and game code to see what's really going on. Lately, how games get ported to PC.</p>
+        </article>
+      </div>
+    </div>
+
+    <p class="offline mono reveal">off-screen <span class="accent">→</span> piano · guitar · basketball</p>
+  </section>
+
+  <section id="work" class="section work">
+    <p class="eyebrow mono reveal">// selected work</p>
+    <h2 class="title reveal">Things I've built</h2>
+
+    <ol class="projects">
+      <li class="project reveal" data-color="#ff6b8b" data-short="Rbx" data-kind="game dev · in progress">
+        <div class="project__link is-static">
+          <span class="project__idx mono">01</span>
+          <h3 class="project__title">Roblox Game</h3>
+          <span class="project__arrow project__arrow--label mono" aria-hidden="true">in progress</span>
+          <div class="project__body">
+            <p class="project__desc">My first real game, built in Roblox Studio. Designing the mechanics, scripting the gameplay and learning what makes a game actually fun to play.</p>
+            <ul class="project__tags mono"><li>Roblox Studio</li><li>Luau</li><li>Game design</li></ul>
+          </div>
+        </div>
+      </li>
+      <li class="project reveal" data-color="#8b6cff" data-short="Port" data-kind="port dev · learning">
+        <div class="project__link is-static">
+          <span class="project__idx mono">02</span>
+          <h3 class="project__title">Game Porting</h3>
+          <span class="project__arrow project__arrow--label mono" aria-hidden="true">no link</span>
+          <div class="project__body">
+            <p class="project__desc">My fork of an open-source compatibility layer that runs a console game natively on PC, tuned for NVIDIA RTX cards with DLSS. I use it to study how renderers, shaders and the code that makes it all run fast actually work.</p>
+            <ul class="project__tags mono"><li>Rust</li><li>Direct3D 12</li><li>DLSS</li></ul>
+            <p class="project__url mono"><span aria-hidden="true">↳</span> github.com/yapping</p>
+          </div>
+        </div>
+      </li>
+      <li class="project reveal" data-color="#ffcb6b" data-short="Eco" data-kind="team project">
+        <div class="project__link is-static">
+          <span class="project__idx mono">03</span>
+          <h3 class="project__title">EcoChallenge</h3>
+          <span class="project__arrow project__arrow--label mono" aria-hidden="true">private</span>
+          <div class="project__body">
+            <p class="project__desc">A team project for a software engineering course, built together with my group and backed by automated testing.</p>
+            <ul class="project__tags mono"><li>Teamwork</li><li>Testing</li><li>Git</li></ul>
+            <p class="project__url mono"><span aria-hidden="true">↳</span> github.com/currently still in private xd</p>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="contact" class="section contact">
+    <p class="eyebrow mono reveal">// what's next</p>
+    <h2 class="contact__title reveal">
+      <span class="line"><span>Let's build</span></span>
+      <span class="line"><span>something <em>good.</em></span></span>
+    </h2>
+    <p class="contact__text reveal">My door is always open for new ideas, collaborations or just a good conversation about the future of tech.</p>
+    <div class="contact__links reveal">
+      <a class="btn btn--solid magnetic" href="linkedin/"><span>LinkedIn →</span></a>
+      <a class="btn magnetic" href="https://github.com/sh4rron" target="_blank" rel="noopener"><span>GitHub ↗</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span class="year">2026</span> sh4rron</span>
+  <span>designed &amp; built by me</span>
+  <a href="#top">back to top ↑</a>
+</footer>
+
+<div class="preview" aria-hidden="true">
+  <div class="preview__card">
+    <span class="preview__big"></span>
+    <span class="preview__sub mono"></span>
+    <span class="preview__title"></span>
+  </div>
+</div>
+
+<script src="script.js?v=3"></script>
+</body>
+</html>
