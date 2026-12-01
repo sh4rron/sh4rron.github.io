@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sh4rron · porting soon™</title>
+<meta name="description" content="the game porting repo opens once it is done.">
+<meta name="theme-color" content="#050d1a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=5">
+<link rel="stylesheet" href="page.css?v=1">
+</head>
+<body class="soon">
+
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div></div>
+<div class="bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="grain"></div>
+</div>
+
+<header class="nav nav--static scrolled">
+  <a href="../" class="logo" aria-label="sh4rron, back home">sh4rron<span class="blink">_</span></a>
+  <a href="../#work" class="back mono"><span aria-hidden="true">←</span> back</a>
+</header>
+
+<main class="soon__main">
+  <section class="soon__hero">
+    <p class="status mono intro" style="--d:.05s"><i class="status__dot"></i> repo status: <b>private</b> · cooking</p>
+    <h1 class="soon__title intro" style="--d:.15s">
+      <span class="ln"><span>the port</span></span>
+      <span class="ln"><span>drops <em class="glitch" data-text="soon™">soon™</em></span></span>
+    </h1>
+    <p class="soon__sub intro" style="--d:.4s">the game porting repo goes public once it actually runs right. no half-baked repos on my watch, ty for ur patience fr 🙏</p>
+  </section>
+
+  <section class="forge intro" style="--d:.6s" aria-label="Interactive particle sculpture">
+    <div class="forge__frame">
+      <div class="forge__bar mono">
+        <span class="forge__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>particle_forge.js</span>
+        <span class="forge__fps js-word">soon</span>
+      </div>
+      <div class="forge__stage">
+        <canvas class="forge__canvas" aria-hidden="true"></canvas>
+        <p class="forge__hint mono"><span class="hint--fine">move ur cursor through it · click to blow it up</span><span class="hint--touch">drag through it · tap to blow it up</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="term intro" style="--d:.75s" aria-label="Build log">
+    <div class="term__frame">
+      <div class="forge__bar mono">
+        <span class="forge__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>~/projects — zsh</span>
+        <span class="term__pct js-pct">0%</span>
+      </div>
+      <pre class="term__body mono" aria-live="off"><code class="js-log"></code><span class="term__caret" aria-hidden="true"></span></pre>
+      <div class="term__progress" aria-hidden="true"><i class="js-bar"></i></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© <span class="year">2026</span> sh4rron</span>
+  <span>eta: when it's done</span>
+  <a href="../">home ↑</a>
+</footer>
+
+<script src="soon.js?v=1"></script>
+</body>
+</html>

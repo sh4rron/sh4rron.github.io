@@ -1,0 +1,75 @@
+/* sh4rron · /github — "soon™" page: particle forge + fake build log. builds on ../style.css */
+
+.soon{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.soon__main{flex:1;width:100%;max-width:1100px;margin:0 auto;padding:130px max(5vw,16px) 70px}
+
+.back{font-size:14px;color:var(--muted);padding:9px 16px;border-radius:999px;transition:color .3s,background-color .3s}
+.back span{display:inline-block;transition:transform .5s var(--ease)}
+.back:hover{color:var(--teal);background:rgba(100,255,218,.09)}
+.back:hover span{transform:translateX(-4px)}
+.nav--static{transform:translate(-50%,-160%)}
+.ready .nav--static{transform:translate(-50%,0);transition-delay:.1s}
+
+/* hero */
+.soon__hero{display:flex;flex-direction:column;align-items:center;text-align:center}
+.status{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(10,25,47,.6);font-size:12px;color:var(--muted)}
+.status b{color:#ffcb6b;font-weight:600}
+.status__dot{position:relative;width:8px;height:8px;border-radius:50%;background:#ffcb6b}
+.status__dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#ffcb6b;animation:pulse 1.8s var(--ease) infinite}
+@keyframes pulse{to{transform:scale(3.2);opacity:0}}
+.soon__title{margin-top:28px;font:700 clamp(46px,9.6vw,128px)/.98 var(--display);letter-spacing:-.055em;color:var(--ink)}
+.soon__title .ln{display:block;overflow:hidden;padding:0 .04em .08em}
+.soon__title .ln>span{display:block;transform:translateY(110%) rotate(3deg);transform-origin:left bottom;transition:transform 1.2s var(--ease)}
+.ready .soon__title .ln>span{transform:none;transition-delay:.25s}
+.ready .soon__title .ln:nth-child(2)>span{transition-delay:.37s}
+.soon__sub{max-width:560px;margin-top:24px;font-size:clamp(16px,2vw,20px);color:var(--soft)}
+
+/* glitch word */
+.glitch{position:relative;display:inline-block;font-style:normal;color:var(--teal)}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;pointer-events:none}
+.glitch::before{color:var(--violet);clip-path:inset(0 0 60% 0);animation:gl1 3.2s steps(1) infinite}
+.glitch::after{color:#ff6b8b;clip-path:inset(55% 0 0 0);animation:gl2 3.2s steps(1) infinite}
+@keyframes gl1{0%,86%,100%{transform:none;opacity:0}87%{transform:translate(-6px,-2px);opacity:1}90%{transform:translate(5px,1px);opacity:1}93%{transform:translate(-3px,0);opacity:1}95%{opacity:0}}
+@keyframes gl2{0%,86%,100%{transform:none;opacity:0}88%{transform:translate(6px,2px);opacity:1}91%{transform:translate(-5px,-1px);opacity:1}94%{transform:translate(3px,0);opacity:1}96%{opacity:0}}
+
+/* shared window frame */
+.forge,.term{margin-top:60px}
+.forge__frame,.term__frame{position:relative;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(17,34,64,.82),rgba(10,25,47,.55));box-shadow:0 40px 100px -40px rgba(139,108,255,.4);overflow:hidden}
+.forge__frame::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:conic-gradient(from var(--ang,0deg),transparent 0 70%,var(--teal) 80%,var(--violet) 90%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rim 6s linear infinite;pointer-events:none;z-index:2}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes rim{to{--ang:360deg}}
+.forge__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.forge__dots{display:flex;gap:6px}
+.forge__dots i{width:10px;height:10px;border-radius:50%;background:#ff6b8b;opacity:.8}
+.forge__dots i:nth-child(2){background:#ffcb6b}
+.forge__dots i:nth-child(3){background:var(--teal)}
+.forge__fps,.term__pct{min-width:60px;text-align:right;color:var(--teal)}
+
+.forge__stage{position:relative;height:clamp(300px,52vh,520px);background:radial-gradient(70% 70% at 50% 50%,rgba(12,33,64,.65),rgba(4,11,23,.95))}
+.forge__canvas{width:100%;height:100%;touch-action:pan-y}
+.has-cursor .forge__canvas{cursor:none}
+.forge__hint{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:11px;color:var(--muted);opacity:.8;pointer-events:none;transition:opacity .6s}
+.forge__hint.gone{opacity:0}
+.hint--touch{display:none}
+@media (hover:none){.hint--fine{display:none}.hint--touch{display:inline}}
+
+/* terminal */
+.term__body{min-height:250px;max-height:320px;overflow:hidden;padding:18px 20px 12px;font-size:13px;line-height:1.75;color:var(--soft);white-space:pre-wrap;word-break:break-word}
+.term__body .p{color:var(--teal)}
+.term__body .m{color:var(--muted)}
+.term__body .ok{color:var(--teal)}
+.term__body .warn{color:#ffcb6b}
+.term__body .err{color:#ff6b8b}
+.term__body .v{color:var(--violet)}
+.term__caret{display:inline-block;width:.6em;height:1.1em;vertical-align:-.2em;background:var(--teal);animation:blink 1s steps(1) infinite}
+.term__progress{height:3px;background:rgba(100,255,218,.08)}
+.term__progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--teal),var(--violet));transform-origin:left;transform:scaleX(0);transition:transform .6s var(--ease)}
+
+.soon .footer{width:100%}
+
+@media (max-width:600px){
+  .soon__main{padding-top:110px}
+  .forge,.term{margin-top:44px}
+  .forge__stage{height:340px}
+  .term__body{font-size:12px;min-height:230px;padding:16px}
+}
