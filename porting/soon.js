@@ -38,7 +38,7 @@
   const stage = $('.forge__stage');
   const hint = $('.forge__hint');
   const wordEl = $('.js-word');
-  const WORDS = ['soon', 'cooking', 'sh4rron', 'wip', 'private', 'brb'];
+  const WORDS = ['vcrr', 'live', '30fps', '8 GB', 'sh4rron', 'endorse'];
   const off = document.createElement('canvas');
   const octx = off.getContext('2d', { willReadFrequently: true });
 
@@ -79,7 +79,7 @@
   function setWord(i) {
     wordIdx = i;
     const word = WORDS[i];
-    wordEl.textContent = word;
+    wordEl.textContent = word.toLowerCase();
     const pts = sample(word);
     const need = Math.max(pts.length, Math.round(pts.length * 1.15));
     while (parts.length < need) parts.push({ x: rand(0, W), y: rand(0, H), vx: 0, vy: 0, tx: 0, ty: 0, size: rand(1.6, 2.6), free: 0, dust: false });
@@ -179,18 +179,18 @@
   const termBody = $('.term__body');
   const SCRIPT = [
     ['cmd', 'git remote -v'],
-    ['out', 'origin  github.com/sh4rron/[redacted] (fetch)', 'm'],
+    ['out', 'origin  github.com/sh4rron/vcrr (fetch)', 'm'],
     ['cmd', 'git push --public'],
-    ['out', 'error: not yet bestie. the port is still cooking 🍳', 'err'],
+    ['out', '✓ repo is public. we out here', 'ok'],
     ['cmd', './build --all'],
     ['bar', '[1/4] porting the renderer', 12],
     ['bar', '[2/4] compiling shaders', 34],
     ['bar', '[3/4] fixing bugs i made yesterday', 61],
     ['bar', '[4/4] chasing fps', 83],
     ['out', 'warn: touching grass… skipped (again)', 'warn'],
-    ['out', '✓ build finished w/ vibes', 'ok'],
-    ['cmd', 'open ./game-porting'],
-    ['out', '→ repo unlocks when the port is done. stay tuned ✦', 'v', 100],
+    ['out', '✓ v0.2.0: 28-32 fps on a laptop 4060, no frame gen', 'ok'],
+    ['cmd', 'open github.com/sh4rron/vcrr'],
+    ['out', '→ go grab it, and endorse it on portwatch ✦', 'v', 100],
   ];
   function line(cls) {
     const s = document.createElement('span');
